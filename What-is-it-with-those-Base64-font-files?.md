@@ -2,4 +2,6 @@ In [`res/fontsB64`](res/fontsB64), there are some files which assign Base64 enco
 Currently, we use [AR PL UKai CN](https://www.freedesktop.org/wiki/Software/CJKUnifonts/) ([available here](https://github.com/saiswa/free-fonts/blob/master/PCLinuxOSFonts/AR%20PL%20UKai%20CN%2C%20Regular.ttc)) as a Chinese font.
 
 Note that this (obivously) is an open source project, therefore it is dependent on open source fonts (unlike a paid website creating similar worksheets, which uses [Microsoft's proprietary KaiTi](https://docs.microsoft.com/en-us/typography/font-list/kaiti)). AR PL UKai does not seem to be developed anymore. Yet, AR PL UKai CN seems to be the [best choice](https://en.wikipedia.org/wiki/List_of_CJK_fonts#Regular_script) in open source [regular script](https://en.wikipedia.org/wiki/Regular_script) fonts.  
-   Do you know some better open source, regular script font? Please [file an issue](https://github.com/12jr/chinese-character-worksheets/issues) suggesting it!
+   Do you know some better open source, regular script font? Please [file an issue](https://github.com/12jr/chinese-character-worksheets/issues) suggesting it (and, maybe, go ahead and implement it)!
+
+*  More on the encoding process: Sometimes it works just to encode the whole .ttc file. In general (and especially in the cases where jsPDF doesn't accept those ttc files), it's better to extract the needed ttf file from the ttc. You can use [FontForge](https://fontforge.github.io/en-US/)) to do so (also see: [How to](https://stackoverflow.com/a/21421199)). 
